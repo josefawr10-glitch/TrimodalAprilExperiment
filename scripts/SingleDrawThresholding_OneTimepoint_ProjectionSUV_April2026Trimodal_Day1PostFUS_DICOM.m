@@ -469,8 +469,8 @@ function updatePanels(handles)
     set(hB1,'Tag','roiBoundary')
 
     % MRI background circle
-    %hBG1 = visboundaries(handles.ax1, handles.bgMasks(:,:,slice), 'Color','g','LineWidth',1);
-    %set(hBG1,'Tag','roiBoundary')
+    hBG1 = visboundaries(handles.ax1, handles.bgMasks(:,:,slice), 'Color','g','LineWidth',1);
+    set(hBG1,'Tag','roiBoundary')
     %
     % % PET T1 tumor
     hold(handles.ax2,'on')
@@ -478,8 +478,8 @@ function updatePanels(handles)
     set(hB2,'Tag','roiBoundary')
 
     % PET T1 background
-    %hBG2 = visboundaries(handles.ax2, handles.bgMasks(:,:,slice), 'Color','g','LineWidth',1);
-    %set(hBG2,'Tag','roiBoundary')
+    hBG2 = visboundaries(handles.ax2, handles.bgMasks(:,:,slice), 'Color','g','LineWidth',1);
+    set(hBG2,'Tag','roiBoundary')
 
     % PET T2 tumor
     % hold(handles.ax4,'on')
